@@ -1,0 +1,21 @@
+:root {
+  --lilac-primary: #8e7cc3;
+  --lilac-light: #e6e0f3;
+  --sage-green: #7d9682;
+  --sage-dark: #556b57;
+  --text-main: #444;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  background-color: #f7f9f7;
+  background-image: linear-gradient(135deg, #f3f0f9 0%, #f7f9f7 100%);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: var(--text-main);
+}
